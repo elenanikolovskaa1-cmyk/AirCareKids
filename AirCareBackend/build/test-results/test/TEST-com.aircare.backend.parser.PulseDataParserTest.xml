@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aircare.backend.parser.PulseDataParserTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-02-13T14:41:54" hostname="DESKTOP-C5A7DVF" time="0.079">
+  <properties/>
+  <testcase name="parse_invalidValue_nonNumeric_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.058"/>
+  <testcase name="parse_validDto_returnsMappedEntity()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.009"/>
+  <testcase name="parse_outOfBoundsLongitude_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.001"/>
+  <testcase name="parse_unknownType_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.0"/>
+  <testcase name="parse_invalidPosition_singleValue_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.0"/>
+  <testcase name="parse_normalizesTypeToLowercase()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.0"/>
+  <testcase name="parse_invalidPosition_nonNumeric_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.001"/>
+  <testcase name="parse_nullDto_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.001"/>
+  <testcase name="parse_outOfBoundsLatitude_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.002"/>
+  <testcase name="parse_offsetTimestamp_parsesCorrectly()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.0"/>
+  <testcase name="parse_invalidTimestamp_returnsNull()" classname="com.aircare.backend.parser.PulseDataParserTest" time="0.001"/>
+  <system-out><![CDATA[2026-02-13 15:41:54,985 [WARN] c.a.backend.parser.PulseDataParser — Failed to parse value 'notANumber' for sensorId=s1: For input string: "notANumber"
+2026-02-13 15:41:55,050 [WARN] c.a.backend.parser.PulseDataParser — Sensor sensorId=s1 at (42.0, 30.0) is outside Skopje bounds, skipping
+2026-02-13 15:41:55,051 [WARN] c.a.backend.parser.PulseDataParser — Skipping unknown metric type 'xyz' for sensorId=s1
+2026-02-13 15:41:55,053 [WARN] c.a.backend.parser.PulseDataParser — Invalid position format '42.0' for sensorId=s1, expected 'lat,lng'
+2026-02-13 15:41:55,055 [WARN] c.a.backend.parser.PulseDataParser — Failed to parse position 'abc,def' for sensorId=s1: For input string: "abc"
+2026-02-13 15:41:55,055 [WARN] c.a.backend.parser.PulseDataParser — Received null DTO, skipping
+2026-02-13 15:41:55,057 [WARN] c.a.backend.parser.PulseDataParser — Sensor sensorId=s1 at (50.0, 21.4) is outside Skopje bounds, skipping
+2026-02-13 15:41:55,060 [WARN] c.a.backend.parser.PulseDataParser — Failed to parse timestamp 'not-a-timestamp' for sensorId=s1: Text 'not-a-timestamp' could not be parsed at index 0
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

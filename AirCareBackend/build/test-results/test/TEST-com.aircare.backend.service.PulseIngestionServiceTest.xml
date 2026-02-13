@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.aircare.backend.service.PulseIngestionServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-02-13T14:41:55" hostname="DESKTOP-C5A7DVF" time="0.169">
+  <properties/>
+  <testcase name="ingest_mixedValidInvalidDuplicate_returnsCorrectCounts()" classname="com.aircare.backend.service.PulseIngestionServiceTest" time="0.163"/>
+  <testcase name="ingest_emptyList_returnsZeroCounts()" classname="com.aircare.backend.service.PulseIngestionServiceTest" time="0.003"/>
+  <testcase name="ingest_nullList_returnsZeroCounts()" classname="com.aircare.backend.service.PulseIngestionServiceTest" time="0.003"/>
+  <system-out><![CDATA[2026-02-13 15:41:55,221 [DEBUG] c.a.b.service.PulseIngestionService — Duplicate measurement skipped: sensorId=s3, type=pm10, timestamp=2024-01-15T13:00:00Z
+2026-02-13 15:41:55,221 [INFO] c.a.b.service.PulseIngestionService — Ingestion complete — total: 3, saved: 1, skipped (invalid): 1, skipped (duplicate): 1
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
